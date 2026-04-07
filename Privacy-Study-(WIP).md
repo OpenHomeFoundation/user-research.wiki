@@ -148,11 +148,11 @@ This includes, for example
 
 - Telling users how private their smart home is and suggesting actions to improve,
 
-> - Visualizing how much the server is talking to the outside
+  - Visualizing how much the server is talking to the outside
 
-> - watching all smart home networks - or overall networks within the home - and pointing out privacy and security vulnerabilities 
+  - watching all smart home networks - or overall networks within the home - and pointing out privacy and security vulnerabilities 
 
-> - Motivating people to take action to improve their privacy
+  - Motivating people to take action to improve their privacy
 
 - suggesting privacy-respecting devices with an “approved by” label
 
@@ -164,13 +164,13 @@ Most participants don’t have the impression that their data is very personal a
 
 The primary users seem to think about provider-user privacy first and foremost. On this topic, they are actively educating themselves, staying up to date about current political effects, and at least in their minds, seem to review their level of privacy regularly, being aware of potential vulnerabilities. Closing gaps and replacing a device or setting it up in a more private manner often has low priority and does not count as one of the favorite tasks of the users - they would appreciate help with the facilitation within Home Assistant.
 
-Reach: _Privacy is a cornerstone of Home Assistant. Therefore, it reaches all of our users and also potential users in our marketing materials._
+> Reach: _Privacy is a cornerstone of Home Assistant. Therefore, it reaches all of our users and also potential users in our marketing materials._
 
 As one of the core values of the Open Home Foundation, privacy impacts all users and all Open Home projects. A big share of the Home Assistant community is probably highly aligned with this value already, while for others there is a big potential of the Open Home Foundation and Home Assistant community acting as educator on online privacy.
 
-Impact: _"Privacy is when the product does not do something." If we execute this opportunity correctly, the effect would be subtle and users should not be aware of it._
+> Impact: _"Privacy is when the product does not do something." If we execute this opportunity correctly, the effect would be subtle and users should not be aware of it._
 
-This might be true for users who are not interested in privacy. For users who are currently investing a lot of effort in researching, setting up, and maintaining their smart home to be private, an opportunity is to help them regain a lot of their time for other purposes. Additionally, executing this opportunity visibly would reassure people about the privacy status of their smart home, taking off the mental load to remember and worry about the vulnerabilities in their smart home system. For people who are not that privacy-conscious there  might become more conscious of their choices and compromises they accept, leading potentially to them valuing privacy more.
+This might be true for users who are not interested in privacy. For users who are currently investing a lot of effort in researching, setting up, and maintaining their smart home to be private, an opportunity is to help them regain a lot of their time for other purposes. Additionally, executing this opportunity visibly would reassure people about the privacy status of their smart home, taking off the mental load to remember and worry about the vulnerabilities in their smart home system. For people who are not that privacy-conscious there is an opportunity to illustrate the choices and compromises they accept about data handling and make them reflect, leading potentially to people making more conscious choices about privacy in the future. 
 
 
 
