@@ -32,7 +32,7 @@ The best practice list with the scenario was also shared with the community in a
 
 ## Semi-structured interviews
 
-We invited the participants to a video call within Google Meet. Initially, we asked the individuals to provide informed consent based on the [User Research Agreement](https://www.openhomefoundation.org/user-research-agreement/) we shared with them. The participants agreed that they allowed us to video and audio record the conversation for research purposes and share the recordings with colleagues within the organization.
+We invited the participants to a video call within Google Meet. Initially, we asked the individuals to provide informed consent based on the [User Research Agreement](https://www.openhomefoundation.org/user-research-agreement/) we shared with them. 
 
 We followed an interview guide for the conversation, including a short introduction covering demographic data about themselves, their living space, and smart home setup, and cohabitants if they have any. Then, we asked each person how they would rate the privacy of their smart home setup on a scale from zero to ten, with ten being the highest, and how they explained their rating.
 
