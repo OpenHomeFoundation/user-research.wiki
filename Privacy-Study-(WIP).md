@@ -123,8 +123,7 @@ Barth, S., & de Jong, M. D. T. (2017). The privacy paradox – Investigating dis
 
 The Home Assistant’s Community Survey 2024 also illustrated the privacy paradox (see figure), where people rated the importance of privacy (M=4.61) and its practical implementation (3.71)  in their smart home on a scale from 1-5.
 
-<img width="1200" height="620" alt="image" src="https://github.com/user-attachments/assets/d7460417-426e-45d3-bd74-8efc567ae7c3" />
-
+<img alt="image" src="https://github.com/user-attachments/assets/d7460417-426e-45d3-bd74-8efc567ae7c3" />
 
 ## Theme 3: There are clear strategies for setting up and maintaining a private smart home
 
