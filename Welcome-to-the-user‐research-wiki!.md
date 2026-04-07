@@ -1,6 +1,6 @@
 This wiki is the central hub for user research at the Open Home Foundation. It brings together insights from internal research as well as contributions from the wider community.
 
-Our goal is to build a shared understanding of how people interact with smart home technologies — their needs, expectations, and concerns — to inform better, more user-centered development across the ecosystem.
+Our goal is to build a shared understanding of how people interact with smart home technologies — their needs, expectations, and concerns — to inform better, more user-centered development across the industry.
 
 You’ll find:
 - Research studies and reports
