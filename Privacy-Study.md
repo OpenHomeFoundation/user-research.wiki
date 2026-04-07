@@ -173,6 +173,8 @@ As one of the core values of the Open Home Foundation, privacy impacts all users
 
 This might be true for users who are not interested in privacy. For users who are currently investing a lot of effort in researching, setting up, and maintaining their smart home to be private, an opportunity is to help them regain a lot of their time for other purposes. Additionally, executing this opportunity visibly would reassure people about the privacy status of their smart home, taking off the mental load to remember and worry about the vulnerabilities in their smart home system. For people who are not that privacy-conscious there is an opportunity to illustrate the choices and compromises they accept about data handling and make them reflect, leading potentially to people making more conscious choices about privacy in the future. 
 
+To discuss the results and ideate on potential solutions, please engage on the [ux-design repo of the Open Home Foundation!](https://github.com/OpenHomeFoundation/ux-design/discussions)
+
 
 
 
