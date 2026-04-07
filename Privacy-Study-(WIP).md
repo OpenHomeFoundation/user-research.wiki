@@ -28,7 +28,7 @@ Furthermore, advising a fictional smart home set up might help to bring up pract
 
 Additionally, preparing for the interview beforehand and reflecting on their attitudes and behavior enables the participants to be more in control of the information they share about themselves, allowing them to withhold topics they don’t want to talk about consciously.
 
-The best practice list with the scenario was also shared with the community in a thread of the Home Assistant Forum, and the link was shared with the participants, allowing them to discuss the topic beforehand with other users and see how others approach it. Additionally, the post in the online forum informs the community about the current user research focus, encouraging the participants to contribute their opinions and collect additional data concerning the practical implementation of a private smart home.
+The best practice list with the scenario was also shared with the community [in a thread of the Home Assistant Forum](https://community.home-assistant.io/t/best-practices-for-a-private-smart-home/778141), and the link was shared with the participants, allowing them to discuss the topic beforehand with other users and see how others approach it. Additionally, the post in the online forum informs the community about the current user research focus, encouraging the participants to contribute their opinions and collect additional data concerning the practical implementation of a private smart home.
 
 ## Semi-structured interviews
 
