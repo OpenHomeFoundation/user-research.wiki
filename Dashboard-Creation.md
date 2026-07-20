@@ -35,7 +35,7 @@ Every single participant failed to independently find the "Features" tab when as
 **Observed pattern: Users opened the card editor and scanned the tabs. They tried Actions, Interactions, Content, and Visibility before reaching Features — or gave up and asked for guidance. Once pointed to Features, most had an "aha" moment and proceeded confidently**.
 
 Supporting evidence:  
-Even when the error rate on the tasks relating to “Features” (add brightness, add AC controls) was low, median hints ≥ 1\. Users don't make many errors once they're in the right place — they just never find “Features” independently. The entry point to “Features” has no clear signifier — users don't know it exists or that it's interactive, which is why the researcher reliably had to intervene." The researcher reliably had to intervene (times in detail in [the time completion analysis](?tab=t.4vsl9bnj56rw)).
+Even when the error rate on the tasks relating to “Features” (add brightness, add AC controls) was low, median hints ≥ 1\. Users don't make many errors once they're in the right place — they just never find “Features” independently. The entry point to “Features” has no clear signifier — users don't know it exists or that it's interactive, which is why the researcher reliably had to intervene." The researcher reliably had to intervene (times in detail in [the time completion analysis](?tab=[t.4vsl9bnj56rw](https://docs.google.com/document/d/16nvyXrmys_j_q6co9ThGmU5K6x5ygLuLha1BJ6BJ5eQ)).
 
 \- P1: Got lost in “Actions”, “Interactions” and “Features” — they felt all the same thing verbally.   
 \- P3: Can't find brightness — “Features” is very hidden  
