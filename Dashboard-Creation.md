@@ -35,7 +35,7 @@ Every single participant failed to independently find the "Features" tab when as
 **Observed pattern: Users opened the card editor and scanned the tabs. They tried Actions, Interactions, Content, and Visibility before reaching Features — or gave up and asked for guidance. Once pointed to Features, most had an "aha" moment and proceeded confidently**.
 
 Supporting evidence:  
-Even when the error rate on the tasks relating to “Features” (add brightness, add AC controls) was low, median hints ≥ 1\. Users don't make many errors once they're in the right place — they just never find “Features” independently. The entry point to “Features” has no clear signifier — users don't know it exists or that it's interactive, which is why the researcher reliably had to intervene." The researcher reliably had to intervene (times in detail in [the time completion analysis](?tab=[t.4vsl9bnj56rw](https://docs.google.com/document/d/16nvyXrmys_j_q6co9ThGmU5K6x5ygLuLha1BJ6BJ5eQ)).
+Even when the error rate on the tasks relating to “Features” (add brightness, add AC controls) was low, median hints ≥ 1\. Users don't make many errors once they're in the right place — they just never find “Features” independently. The entry point to “Features” has no clear signifier — users don't know it exists or that it's interactive, which is why the researcher reliably had to intervene." The researcher reliably had to intervene (times in detail in [the time completion analysis](https://docs.google.com/document/d/16nvyXrmys_j_q6co9ThGmU5K6x5ygLuLha1BJ6BJ5eQ)).
 
 \- P1: Got lost in “Actions”, “Interactions” and “Features” — they felt all the same thing verbally.   
 \- P3: Can't find brightness — “Features” is very hidden  
@@ -59,7 +59,7 @@ Every participant was blocked by the presence of raw markdown in the title/headi
 
 Supporting evidence:
 
-Users made the most mistakes (a median of 3\) in facing the title card, and having a pretty impressive time range for such a small task request: “add title to this card”. Some users got to spend almost 4min on this, and the average is over 2min (times in detail in [the time completion analysis](?tab=t.4vsl9bnj56rw)).
+Users made the most mistakes (a median of 3\) in facing the title card, and having a pretty impressive time range for such a small task request: “add title to this card”. Some users got to spend almost 4min on this, and the average is over 2min [the time completion analysis](https://docs.google.com/document/d/16nvyXrmys_j_q6co9ThGmU5K6x5ygLuLha1BJ6BJ5eQ)).
 
 \- P1: "It is too complex to change text."   
 \- P2: Completely lost in markdown. Had to be guided.   
@@ -91,7 +91,7 @@ Every participant either failed with "By Card" first, or skipped it entirely. "B
 
 Supporting evidence:
 
-The first tile card they added (Add Ceiling lights) was the one with the most median errors (3) in the whole process, due to the inexistence of a mental model to find the right card (times in detail in [the time completion analysis](?tab=t.4vsl9bnj56rw)).
+The first tile card they added (Add Ceiling lights) was the one with the most median errors (3) in the whole process, due to the inexistence of a mental model to find the right card (times in detail in [the time completion analysis](https://docs.google.com/document/d/16nvyXrmys_j_q6co9ThGmU5K6x5ygLuLha1BJ6BJ5eQ)).
 
 \- P1: Typed "Ceiling lights" in the card picker, scrolled and missed it — friction throughout.  
 \- P2: Typed "ceiling light" in the main search box — found nothing. Eventually landed on By Entity. "By Entity selection always seems to work."  
@@ -126,7 +126,7 @@ The path was
 
 Supporting evidence:
 
-Same as before, this is supported in the data by the median errors (3) and the average time (almost 6min) that takes to achieve the first cards (times in detail in [the time completion analysis](?tab=t.4vsl9bnj56rw)).
+Same as before, this is supported in the data by the median errors (3) and the average time (almost 6min) that takes to achieve the first cards [the time completion analysis](https://docs.google.com/document/d/16nvyXrmys_j_q6co9ThGmU5K6x5ygLuLha1BJ6BJ5eQ)).
 
 \- P4: "Not sure what 'Interactions' does in card context — sounds very similar to ‘Features’ and ‘Content’."   
 \- P5: "I assume Interactions is where I change things."  
@@ -197,7 +197,7 @@ Opportunity: Audit visible labels for user-facing understandability from a UX co
 The section sizing control (1, 2, 3 columns / 1/3, 2/3) was widely misunderstood. Participants interpreted the numbers as percentages, widths, or counts — and the visual result after setting a value rarely matched expectations. Additionally, the difference between the edit-mode preview and the final saved result surprised several participants.
 
 Supporting evidence:  
-This tasks clusters tightly (1m58s – 3m35s) with median 1 error and 0 hints. Everyone finds the section width setting and figures it out through trial and error. The confusion is conceptual (what does the number "2" mean?), not navigational. (times in detail in [the time completion analysis](?tab=t.4vsl9bnj56rw)).
+This tasks clusters tightly (1m58s – 3m35s) with median 1 error and 0 hints. Everyone finds the section width setting and figures it out through trial and error. The confusion is conceptual (what does the number "2" mean?), not navigational. [the time completion analysis](https://docs.google.com/document/d/16nvyXrmys_j_q6co9ThGmU5K6x5ygLuLha1BJ6BJ5eQ)).
 
 \- "Setting the section bar to 2/3 didn't provide 2/3 visibility, but 1/2." (P1)  
 \- "Visibility 1–4 sections didn't match expectations." (P4)  
@@ -218,7 +218,7 @@ Opportunity: Replace or supplement the numeric column input with a visual repres
 Despite high early friction, most participants improved significantly by the 3rd or 4th card. The "By Entity" path became their default. Card creation time dropped noticeably. Participants expressed growing confidence.
 
 Supporting evidence:  
-Pattern learning is visible in the data. Window cover (\#6) and Floor lamp (\#3), which come after users have done 2–4 cards already, drop to 0 median errors and 0 hints. The by-entity path becomes fluent after repetition — suggesting the core issue is discoverability on first encounter, not the interaction itself (times in detail in [the time completion analysis](?tab=t.4vsl9bnj56rw)).
+Pattern learning is visible in the data. Window cover (\#6) and Floor lamp (\#3), which come after users have done 2–4 cards already, drop to 0 median errors and 0 hints. The by-entity path becomes fluent after repetition — suggesting the core issue is discoverability on first encounter, not the interaction itself (times in detail in [the time completion analysis](https://docs.google.com/document/d/16nvyXrmys_j_q6co9ThGmU5K6x5ygLuLha1BJ6BJ5eQ)).
 
 \- "Took me a bit on the start but I really like it now." (P2)  
 \- "This was much much easier." (P8, after discovering By Entity)  
