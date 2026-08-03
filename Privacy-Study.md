@@ -2,7 +2,7 @@
 
 This user study was exploratory, with the purpose of investigating the product opportunity gap in privacy, as it was at the time the most unexplored area for the product team (when the study was conducted, in winter 2024/2025).
 
-Annika will also present this work as a poster at [ACM CHI 2026](https://chi2026.acm.org/) on Tuesday, April 14. Here you can find the paper: [Annika Sabrina Schulz and Paulus Schoutsen. 2026. Building a Private Smart Home: User Motivations and Challenges. In Extended Abstracts of the 2026 CHI Conference on Human Factors in Computing Systems (CHI EA’26), April 13–17, 2026, Barcelona, Spain. ACM, New York, NY, USA, 5 pages. https://doi.org/10.1145/3772363.3798963 ](https://github.com/OpenHomeFoundation/user-research/blob/main/chi26_privacy_poster.pdf)
+Annika will also present this work as a poster at [ACM CHI 2026](https://chi2026.acm.org/) on Tuesday, April 14. Here you can find the paper: [Annika Sabrina Schulz and Paulus Schoutsen. 2026. Building a Private Smart Home: User Motivations and Challenges. In Extended Abstracts of the 2026 CHI Conference on Human Factors in Computing Systems (CHI EA’26), April 13–17, 2026, Barcelona, Spain. ACM, New York, NY, USA, 5 pages. https://doi.org/10.1145/3772363.3798963 ](https://dl.acm.org/doi/full/10.1145/3772363.3798963)
 
 # Research Approach
 
